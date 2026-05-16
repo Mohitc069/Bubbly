@@ -1,0 +1,9 @@
+@echo off
+cd /d "%~dp0"
+if not exist build\classes mkdir build\classes
+echo Compiling Java sources (if needed)...
+javac -d build\classes src\chatting\application\*.java
+echo Copying icons...
+robocopy "%~dp0src\icons" "%~dp0build\classes\icons" /E >nul
+echo Starting Client...
+java -cp build\classes chatting.application.Client
