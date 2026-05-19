@@ -69,8 +69,3 @@ If you prefer separate jars, build classes and use `jar` with `-C` to include on
 ## Repository
 Source pushed to: https://github.com/Mohitc069/Bubbly
 
----
-If you want, I can (choose one):
-- create GitHub Actions workflow to build on push,
-- create `server.jar` and `client.jar` and add them as GitHub Release assets,
-- or help convert this to a browser-based chat app for Vercel hosting.
